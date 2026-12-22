@@ -1,6 +1,6 @@
 cask "muninn" do
-  version "0.14.0"
-  sha256 "b3aa9d7e6ce87dc3b4cdc5cd7dd055f18fced7496eb93e076b1555863be4b3a7"
+  version "0.14.1"
+  sha256 "448a73fb3824fc837861e64145014ea9e75c7c7ebff2bbbf051530b3924c4ff1"
 
   url "https://github.com/Nishanth-Gobi/Muninn/releases/download/v#{version}/Muninn-#{version}.dmg"
   name "Muninn"
