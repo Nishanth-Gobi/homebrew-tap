@@ -7,10 +7,15 @@ cask "muninn" do
   desc "Dictation and meeting transcripts, filed by task"
   homepage "https://github.com/Nishanth-Gobi/Muninn"
 
-  depends_on macos: :tahoe
   depends_on arch: :arm64
+  depends_on macos: :tahoe
 
   app "Muninn.app"
+
+  zap trash: [
+    "~/Library/Application Support/Muninn",
+    "~/Library/Preferences/com.nishanthgobi.muninn.plist",
+  ]
 
   caveats <<~EOS
     Muninn is signed with its own certificate, not notarized by Apple.
@@ -20,9 +25,4 @@ cask "muninn" do
 
     Setup downloads one speech model, ~600 MB, for dictation and meetings alike.
   EOS
-
-  zap trash: [
-    "~/Library/Application Support/Muninn",
-    "~/Library/Preferences/com.nishanthgobi.muninn.plist",
-  ]
 end
